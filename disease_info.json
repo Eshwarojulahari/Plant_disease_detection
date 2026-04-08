@@ -1,0 +1,21 @@
+{
+  "Tomato___Late_blight": {
+    "pesticides": ["Mancozeb", "Chlorothalonil"],
+    "precautions": [
+      "Remove infected leaves",
+      "Avoid overhead irrigation",
+      "Ensure proper air circulation"
+    ]
+  },
+  "Tomato___Early_blight": {
+    "pesticides": ["Azoxystrobin", "Copper fungicide"],
+    "precautions": [
+      "Use disease-free seeds",
+      "Practice crop rotation"
+    ]
+  },
+  "Tomato___healthy": {
+    "pesticides": ["None"],
+    "precautions": ["Maintain regular monitoring"]
+  }
+}
